@@ -1,0 +1,73 @@
+[
+  {
+    "id": 1,
+    "title": "Street 7.75 Complete Kaykay",
+    "price": "₺2.999",
+    "oldPrice": "₺3.299",
+    "description": "Taşıma kapasitesi: Düz ve hobi sürüşlerinde 90 kg / Hareket çalışmak için 60 kg. Gang Skateboards tahtalar dünyanın en sağlam ve en esnek ağacı olan Akçaağaçtan üretilmiştir. Gang tahtalar 7 katman olup yapıştırıcı olarak resin kullanılmıştır. 7 Kat Akçaağaç, 52mm 99A tekerlek, Alum truck, ABEC 9 rulman, Gang marka zımpara ve hardware.",
+    "highlights": [
+      "Maple 7 kat deck",
+      "ABEC-7 rulman",
+      "90A bushing, yumuşak dönüş"
+    ],
+    "images": [
+      "images/prod1-4.jpg",
+      "images/prod1-2.jpg",
+      "images/prod1-3.jpg",
+      "images/prod1-1.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Gang 8.0 Skull Snake Complete (Pro)",
+    "price": "₺3.149",
+    "oldPrice": "₺3.499",
+    "description": "Profesyonel set, yüksek rebound bushing, hızlı rulman. 8.0\" deck boyutu, park ve street için dengeli.",
+    "highlights": [
+      "Profesyonel seviye ekipman",
+      "12–31 Aralık arası hediye sticker",
+      "Aynı gün kargo"
+    ],
+    "images": [
+      "images/prod2-1.jpg",
+      "images/prod2-2.jpg",
+      "images/prod2-3.jpg",
+      "images/prod2-4.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Cruise 8.25 Komple",
+    "price": "₺3.799",
+    "oldPrice": "₺4.099",
+    "description": "Şehir içi cruise için ideal; geniş deck daha stabil sürüş sağlar. Yumuşak teker ile pürüzsüz akış.",
+    "highlights": [
+      "Yumuşak 78A teker",
+      "Geniş deck ile stabilite",
+      "Kolay hızlanma"
+    ],
+    "images": [
+      "images/prod3-1.jpg",
+      "images/prod3-2.jpg",
+      "images/prod3-3.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Park Pro 8.5 Komple",
+    "price": "₺4.499",
+    "oldPrice": "₺4.999",
+    "description": "Havada stabil, sert bushing ile park/rampe için ayarlı. Dayanıklı truck ve yüksek rebound tekerler.",
+    "highlights": [
+      "Sert 95A bushing",
+      "Yüksek rebound teker",
+      "Isıya dayanıklı rulman kalkanı"
+    ],
+    "images": [
+      "images/prod4-1.jpg",
+      "images/prod4-2.jpg",
+      "images/prod4-3.jpg",
+      "images/prod4-4.jpg"
+    ]
+  }
+]

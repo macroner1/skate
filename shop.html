@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skatex — Shop</title>
+
+  <!-- CSS (existing theme files) -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+
+  <style>
+    .shop-toolbar{max-width:1200px;margin:24px auto 0;padding:0 16px;display:flex;gap:12px;justify-content:space-between;align-items:center}
+    .shop-toolbar input[type="search"]{min-width:240px;border:2px solid #222;border-radius:10px;padding:10px 12px;background:#0f0f0f;color:#fff}
+    .empty{color:#9aa0a6;text-align:center;padding:40px 16px;border:2px dashed #333;border-radius:12px}
+  </style>
+</head>
+<body>
+
+  <!-- Top bar -->
+  <div class="main-top">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+          <div class="text-slid-box">
+            <div id="offer-box" class="carouselTicker">
+              <ul class="offer-box">
+                <li><i class="fab fa-opencart"></i> Tüm ürünlerde geçerli %10 indirim</li>
+                <li><i class="fab fa-opencart"></i> 50% - 80% off on Fashion</li>
+                <li><i class="fab fa-opencart"></i> 20% indirim kodu: offT20</li>
+                <li><i class="fab fa-opencart"></i> %50 indirim! Hemen satın al</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-6 col-sm-12 col-xs-12">
+          <div class="right-phone-box">
+            <p>Bizi ara :- <a href="#">0 (212) 213 66 39</a></p>
+          </div>
+          <div class="our-link">
+            <ul>
+              <li><a href="#">Hesabım</a></li>
+              <li><a href="#">Konumumuz</a></li>
+              <li><a href="#">Bize ulaşın</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light navbar-default bootsnav">
+      <div class="container">
+        <div class="navbar-header">
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-menu">
+            <i class="fa fa-bars"></i>
+          </button>
+          <a class="navbar-brand" href="index.html"><img src="images/logo.png" class="logo" alt=""></a>
+        </div>
+        <div class="collapse navbar-collapse" id="navbar-menu">
+          <ul class="nav navbar-nav ml-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+            <li class="dropdown megamenu-fw active"><a href="shop.html" class="nav-link">Ürünler</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Hakkımızda</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact-us.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="attr-nav">
+          <ul>
+            <li class="side-menu">
+              <a href="cart.html">
+                <i class="fa fa-shopping-bag"></i>
+                <span class="badge">0</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="side">
+        <a href="#" class="close-side"><i class="fa fa-times"></i></a>
+        <li class="cart-box">
+          <ul class="cart-list">
+            <li class="total">
+              <a href="cart.html" class="btn btn-default hvr-hover btn-cart">Sepete Git</a>
+            </li>
+          </ul>
+        </li>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Title -->
+  <div class="all-title-box">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <h2>Shop</h2>
+          <ul class="breadcrumb">
+            <li class="breadcrumb-item"><a href="index.html">Ana Sayfa</a></li>
+            <li class="breadcrumb-item active">Shop</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toolbar -->
+  <div class="shop-toolbar">
+    <div class="count"><span id="count">0</span> ürün</div>
+    <input id="q" type="search" placeholder="Ara (isim)..." />
+  </div>
+
+  <!-- Grid -->
+  <div class="shop-box-inner">
+    <div class="container">
+      <div class="row">
+        <div class="col-xl-3 col-lg-3 d-none d-lg-block sidebar-shop-left"></div>
+
+        <div class="col-xl-9 col-lg-9 col-sm-12 col-xs-12 shop-content-right">
+          <div class="right-product-box">
+            <div class="row product-categorie-box">
+              <div class="tab-content" style="width:100%;">
+                <div role="tabpanel" class="tab-pane fade show active" id="grid-view">
+                  <div id="grid" class="row"></div>
+                  <div id="empty" class="empty" style="display:none;">Ürün bulunamadı.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div><!-- /col -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="container"><div class="row"><div class="col">© Skatex</div></div></div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/jquery-3.2.1.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+
+  <script>
+    // ---------- Cart helpers ----------
+    const CART_KEY = "skx_cart_v1";
+    function readCart(){ try { return JSON.parse(localStorage.getItem(CART_KEY)||"[]"); } catch { return []; } }
+    function writeCart(items){ localStorage.setItem(CART_KEY, JSON.stringify(items)); }
+    function addToCart(id, qty=1){
+      const cart = readCart();
+      const row = cart.find(x => String(x.id) === String(id));
+      if (row) row.qty += qty; else cart.push({ id, qty });
+      writeCart(cart); updateCartBadge();
+    }
+    function cartCount(){ return readCart().reduce((n,x)=>n+(Number(x.qty)||0),0); }
+    function updateCartBadge(){
+      const b = document.querySelector(".attr-nav .badge");
+      if (b) b.textContent = String(cartCount());
+    }
+
+    // ---------- Render ----------
+    let PRODUCTS = [];
+    let FILTERED = [];
+
+    function cardTemplate(p){
+      const cover = (p.images && p.images[0]) ? p.images[0] : "images/placeholder.jpg";
+      return `
+        <div class="col-sm-6 col-md-6 col-lg-4 col-xl-4">
+          <div class="products-single fix" data-id="${p.id}">
+            <div class="box-img-hover" data-role="open" style="cursor:pointer;">
+              <div class="type-lb">${p.oldPrice ? '<p class="sale">Sale</p>' : ''}</div>
+              <img src="${cover}" class="img-fluid" alt="${p.title}">
+              <div class="mask-icon">
+                <ul>
+                  <li><a href="#" data-role="open" title="İncele"><i class="fas fa-eye"></i></a></li>
+                </ul>
+                <a class="cart" href="#" data-role="cart">Sepete Ekle</a>
+              </div>
+            </div>
+            <div class="why-text">
+              <h4>${p.title}</h4>
+              <h5>${p.price || ""} ${p.oldPrice ? `<span style="color:#9aa0a6;text-decoration:line-through;font-size:.9rem;margin-left:8px">${p.oldPrice}</span>`: ""}</h5>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function render(list){
+      const grid = document.getElementById("grid");
+      const empty = document.getElementById("empty");
+      grid.innerHTML = list.map(cardTemplate).join("");
+      document.getElementById("count").textContent = list.length;
+      empty.style.display = list.length ? "none" : "block";
+    }
+
+    function applyFilter(){
+      const q = (document.getElementById("q").value || "").toLowerCase().trim();
+      FILTERED = !q ? PRODUCTS : PRODUCTS.filter(p => (p.title||"").toLowerCase().includes(q));
+      render(FILTERED);
+    }
+
+    async function loadProducts(){
+      const res = await fetch("products.json", { cache: "no-store" });
+      if (!res.ok) throw new Error("products.json yüklenemedi");
+      const data = await res.json();
+      if (!Array.isArray(data)) throw new Error("products.json dizi olmalı");
+      PRODUCTS = data;
+      applyFilter();
+    }
+
+    // ---------- Events ----------
+    document.addEventListener("DOMContentLoaded", () => {
+      updateCartBadge();
+      loadProducts().catch(err => {
+        console.error(err);
+        document.getElementById("grid").innerHTML = `<div class="empty">Ürünler yüklenemedi.</div>`;
+      });
+
+      document.getElementById("q").addEventListener("input", applyFilter);
+
+      document.getElementById("grid").addEventListener("click", (e) => {
+        const card = e.target.closest(".products-single");
+        if (!card) return;
+        const id = card.getAttribute("data-id");
+
+        if (e.target.closest("[data-role='cart']")) {
+          e.preventDefault();
+          addToCart(id, 1);
+          return;
+        }
+        if (e.target.closest("[data-role='open']")) {
+          e.preventDefault();
+          window.location.href = `urun-detay.html?id=${encodeURIComponent(id)}`;
+        }
+      });
+    });
+  </script>
+
+  <script src="https://kit.fontawesome.com/a2e0e6ad59.js" crossorigin="anonymous"></script>
+</body>
+</html>
